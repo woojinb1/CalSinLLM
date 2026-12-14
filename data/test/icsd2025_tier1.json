@@ -1,0 +1,6272 @@
+[
+  {
+    "coll_code": [
+      "210089",
+      "210090",
+      "210091",
+      "210092",
+      "209999"
+    ],
+    "target": {
+      "material_formula": "Sr2VCrAsO3",
+      "material_string": "Sr2VCrAsO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Sr",
+        "material_string": "Sr pieces (99.5%)"
+      },
+      {
+        "material_formula": "As",
+        "material_string": "As pieces (99.999%)"
+      },
+      {
+        "material_formula": "Cr",
+        "material_string": "Cr powders (99.99%)"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5 powders (99.99%)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3 powders (99.97%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211175",
+      "211180"
+    ],
+    "target": {
+      "material_formula": "Ni0.2Mn0.2Co0.2Cu0.2Zn0.2Cr2O4",
+      "material_string": "[Ni0.2Mn0.2Co0.2Cu0.2Zn0.2]Cr2O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Co3O4",
+        "material_string": "Co3O4"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211294"
+    ],
+    "target": {
+      "material_formula": "Gd2NiIrO6",
+      "material_string": "Gd2NiIrO6 (GNIO)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "gadolinium oxide (Gd2O3, > 99.9 % Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "nickel oxide (NiO, > 99.9 %, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "IrO2",
+        "material_string": "iridium oxide (IrO2, 99.9 %; Sigma-Aldrich)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211503"
+    ],
+    "target": {
+      "material_formula": "SrFeO2.48",
+      "material_string": "SrFeO2.48 ± 0.02"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "strontium carbonate"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "iron(III) oxide"
+      },
+      {
+        "material_formula": "SrFeO2.75",
+        "material_string": "SrFeO2.75 ± 0.01"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212202"
+    ],
+    "target": {
+      "material_formula": "Na0.20La0.267NbO3",
+      "material_string": "NaxLa(1−x)/3NbO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "212205"
+    ],
+    "target": {
+      "material_formula": "Na0.35La0.217NbO3",
+      "material_string": "NaxLa(1−x)/3NbO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "212206"
+    ],
+    "target": {
+      "material_formula": "Na0.4La0.2NbO3",
+      "material_string": "NaxLa(1−x)/3NbO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "212207"
+    ],
+    "target": {
+      "material_formula": "Na0.45La0.183NbO3",
+      "material_string": "NaxLa(1−x)/3NbO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "212250"
+    ],
+    "target": {
+      "material_formula": "K2Zn0.9Ga0.1V2O7.05",
+      "material_string": "K2Zn1–xGaxV2O7+0.5x"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 773.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212251"
+    ],
+    "target": {
+      "material_formula": "K2Zn0.8Ga0.2V2O7.1",
+      "material_string": "K2Zn1–xGaxV2O7+0.5x"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 773.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212252"
+    ],
+    "target": {
+      "material_formula": "K2Zn0.7Ga0.3V2O7.15",
+      "material_string": "K2Zn0.7Ga0.3V2O7.15"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3 (99%, Xilong Scientific Co., Ltd.)"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO (99.0%, Aladdin)"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5 (99.5%, Aladdin)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99%, Aladdin)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 773.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212696"
+    ],
+    "target": {
+      "material_formula": "TlCuS",
+      "material_string": "TlCuS"
+    },
+    "precursors": [
+      {
+        "material_formula": "Tl",
+        "material_string": "thallium shot"
+      },
+      {
+        "material_formula": "Cu",
+        "material_string": "copper powder"
+      },
+      {
+        "material_formula": "S",
+        "material_string": "Sulfur pieces"
+      }
+    ],
+    "sintering_temp": {
+      "value": 573.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "213308"
+    ],
+    "target": {
+      "material_formula": "Ca4Fe5.17O6S4",
+      "material_string": "synthetic analog of cafeosite"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaO",
+        "material_string": "reagent-grade CaO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "Fe",
+        "material_string": "carbonyl iron"
+      },
+      {
+        "material_formula": "S",
+        "material_string": "elemental sulfur"
+      },
+      {
+        "material_formula": "FeS",
+        "material_string": "FeS (troilite)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "207882"
+    ],
+    "target": {
+      "material_formula": "BaSn0.3In0.7O2.09H0.15",
+      "material_string": "BaSn0.3In0.7O2.09D0.15"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "SnO2",
+        "material_string": "SnO2"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "207883"
+    ],
+    "target": {
+      "material_formula": "BaSn0.4In0.6O2.16H0.16",
+      "material_string": "BaSn0.4In0.6O2.16D0.16"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (High Purity Chemicals; 99.95%)"
+      },
+      {
+        "material_formula": "SnO2",
+        "material_string": "SnO2 (High Purity Chemicals; 99.9%)"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3 (High Purity Chemicals; 99.99%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "207885"
+    ],
+    "target": {
+      "material_formula": "BaSn0.5In0.5O2.32H0.14",
+      "material_string": "BaSn0.5In0.5O2.32D0.14"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (High Purity Chemicals; 99.95%)"
+      },
+      {
+        "material_formula": "SnO2",
+        "material_string": "SnO2 (High Purity Chemicals; 99.9%)"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3 (High Purity Chemicals; 99.99%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "207896"
+    ],
+    "target": {
+      "material_formula": "BaSn0.3In0.7O2.09H0.17",
+      "material_string": "BaSn0.3In0.7O2.09D0.17"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (High Purity Chemicals; 99.95%)"
+      },
+      {
+        "material_formula": "SnO2",
+        "material_string": "SnO2 (High Purity Chemicals; 99.9%)"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3 (High Purity Chemicals; 99.99%)"
+      },
+      {
+        "material_formula": "Zn(NO3)2",
+        "material_string": "Zn(NO3)2·6H2O"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "207899"
+    ],
+    "target": {
+      "material_formula": "Li0.8Ta1.6W0.4PO8",
+      "material_string": "xW = 0.20"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3 (Kojundo Chemical, 99.99%)"
+      },
+      {
+        "material_formula": "Ta2O5",
+        "material_string": "Ta2O5 (Rare Metallic, 99.99%)"
+      },
+      {
+        "material_formula": "NH4H2PO4",
+        "material_string": "NH4H2PO4 (Wako Chemical, ≥99%)"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3 (Sigma-Aldrich, 99.9%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "207900",
+      "207901",
+      "207902"
+    ],
+    "target": {
+      "material_formula": "Rb5BiMo4O16",
+      "material_string": "Rb5BiMo4O16"
+    },
+    "precursors": [
+      {
+        "material_formula": "Rb2CO3",
+        "material_string": "Rb2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 843.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "207904"
+    ],
+    "target": {
+      "material_formula": "SrPbGa4O8",
+      "material_string": "SrPbGa4O8"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3 (99.95%, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "PbO",
+        "material_string": "PbO (99.9%, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99%, Beijing Founde Star Science & Technology Co., Ltd.)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214039"
+    ],
+    "target": {
+      "material_formula": "Ba2TiZrO6",
+      "material_string": "Ba2TiZrO6"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214040"
+    ],
+    "target": {
+      "material_formula": "Ba1.9Sr0.1TiZrO6",
+      "material_string": "Ba2−xSrxTiZrO6 (x = 0.10)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214041"
+    ],
+    "target": {
+      "material_formula": "Ba1.8Sr0.2TiZrO6",
+      "material_string": "Ba2−xSrxTiZrO6 (x = 0.20)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214106",
+      "214107"
+    ],
+    "target": {
+      "material_formula": "K0.4Na0.6NbO3",
+      "material_string": "x = 0.40 (KNN40)"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3(99%)"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3(99%)"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5(99%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1123.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214110",
+      "214111"
+    ],
+    "target": {
+      "material_formula": "K0.6Na0.4NbO3",
+      "material_string": "KxNa(1−x)NbO3 (KNNx) ceramics"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3(99%)"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3(99%)"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5(99%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1123.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214145"
+    ],
+    "target": {
+      "material_formula": "NaGa(WO4)2",
+      "material_string": "NaGa(WO4)2"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Sodium carbonate (Na2CO3, 99.9%)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "gallium oxide (Ga2O3, 99.9%)"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "tungsten trioxide (WO3, 99%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214146"
+    ],
+    "target": {
+      "material_formula": "NaSc(WO4)2",
+      "material_string": "NaSc(WO4)2"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Sodium carbonate (Na2CO3, 99.9%)"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "scandium oxide (Sc2O3, 99.9%)"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "tungsten trioxide (WO3, 99%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212485"
+    ],
+    "target": {
+      "material_formula": "Ce2Y2O7",
+      "material_string": "Ce2Y2O7"
+    },
+    "precursors": [
+      {
+        "material_formula": "CeO2",
+        "material_string": "CeO2"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212493"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3Cu0.1Fe0.2Mn0.4O2",
+      "material_string": "NaNi0.3Cu0.1Fe0.2Mn0.4O2 (NaNCFMO)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212494"
+    ],
+    "target": {
+      "material_formula": "NaNi0.25Cu0.1Mg0.05Fe0.2Mn0.4O2",
+      "material_string": "NaNi0.25Cu0.1Mg0.05Fe0.2Mn0.4O2 (NaNCMFMO)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213253"
+    ],
+    "target": {
+      "material_formula": "Ba2TiSi1.9Ge0.1O8",
+      "material_string": "Ba2TiSi1.9Ge0.1O8"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "213254"
+    ],
+    "target": {
+      "material_formula": "Ba2TiSi1.8Ge0.2O8",
+      "material_string": "Ba2TiSi1.8Ge0.2O8"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "207905"
+    ],
+    "target": {
+      "material_formula": "Ca0.865Pb1.135Ga4O8",
+      "material_string": "Ca0.865(2)Pb1.135(2)Ga4O8"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "PbO",
+        "material_string": "PbO"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208086"
+    ],
+    "target": {
+      "material_formula": "Na2.7Eu0.15Sc2(PO4)3",
+      "material_string": "NSP/Eu2+ (x = 0.05)"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaCO3",
+        "material_string": "NaCO3"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3"
+      },
+      {
+        "material_formula": "NH4H2PO4",
+        "material_string": "NH4H2PO4"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 573.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208192"
+    ],
+    "target": {
+      "material_formula": "Na3Yb(BO3)2",
+      "material_string": "Na3Yb(BO3)2"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Yb2O3",
+        "material_string": "Yb2O3"
+      },
+      {
+        "material_formula": "H3BO3",
+        "material_string": "H3BO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213734"
+    ],
+    "target": {
+      "material_formula": "Na0.4375Bi0.4375Ca0.125TiO3",
+      "material_string": "(Na0.5Bi0.5)1-xCaxTiO3 (x = 0.125)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "CaO",
+        "material_string": "natural CaO extracted from waste Pensi shells"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213739"
+    ],
+    "target": {
+      "material_formula": "Na0.375Bi0.375Ca0.25TiO3",
+      "material_string": "(Na0.5Bi0.5)0.75Ca0.25TiO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "CaO",
+        "material_string": "natural CaO"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213764"
+    ],
+    "target": {
+      "material_formula": "Pr0.9Sr0.1Mn0.9Ti0.1O3",
+      "material_string": "Pr0.9Sr0.1Mn0.9Ti0.1O3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Pr6O11",
+        "material_string": "Praseodymium oxide Pr6O11"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "manganese oxide MnO2"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "strontium carbonate SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "titanium oxide TiO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213874"
+    ],
+    "target": {
+      "material_formula": "(Bi0.75Sm0.05Ba0.2)(Fe0.8Ti0.2)O3",
+      "material_string": "BFBT05Sm"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3 (99.0%, Aldrich)"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (99.9%, Aldrich)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3 (99.0%, Aldrich)"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2 (99.9%, Aldrich)"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3 (99.99%, Aldrich)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "213875"
+    ],
+    "target": {
+      "material_formula": "(Bi0.7Sm0.1Ba0.2)(Fe0.8Ti0.2)O3",
+      "material_string": "BFBT01Sm"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3 (99.0%, Aldrich)"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (99.9%, Aldrich)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3 (99.0%, Aldrich)"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2 (99.9%, Aldrich)"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3 (99.99%, Aldrich)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "214075"
+    ],
+    "target": {
+      "material_formula": "CaLa0.89Bi0.01Er0.10MgTaO6",
+      "material_string": "CLMTO:0.01Bi3+,0.10Er3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      },
+      {
+        "material_formula": "Ta2O5",
+        "material_string": "Ta2O5"
+      },
+      {
+        "material_formula": "Er2O3",
+        "material_string": "Er2O3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "214605"
+    ],
+    "target": {
+      "material_formula": "Sr2(Fe0.9V0.1)MoO6",
+      "material_string": "V - doped Sr2(Fe0.9V0.1)MoO6 (S(FV)M)"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1493.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "214606"
+    ],
+    "target": {
+      "material_formula": "Sr2Fe(Mo0.9V0.1)O6",
+      "material_string": "Sr2Fe(Mo0.9V0.1)O6 (SF(MV))"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1493.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "214933"
+    ],
+    "target": {
+      "material_formula": "Ca1.5Bi0.5Fe1.5W0.5O6",
+      "material_string": "Ca1.5Bi0.5Fe1.5W0.5O6"
+    },
+    "precursors": [
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "Fe2WO6",
+        "material_string": "Fe2WO6 precursor"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208581"
+    ],
+    "target": {
+      "material_formula": "Nb14.17W2.765O44",
+      "material_string": "Nb14.17(7)W2.765(7)O44"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "218575",
+      "218579"
+    ],
+    "target": {
+      "material_formula": "SrNi0.2Nb0.2W0.2Ti0.2Mn0.2O3",
+      "material_string": "SrNi0.2Nb0.2W0.2Ti0.2Mn0.2O3"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Mn2O3",
+        "material_string": "Mn2O3"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218821"
+    ],
+    "target": {
+      "material_formula": "Ba2.87Dy0.13ZnB5O14P",
+      "material_string": "BZBP:0.13Dy3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3 (99%)"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO (99%)"
+      },
+      {
+        "material_formula": "H3BO3",
+        "material_string": "H3BO3 (99%)"
+      },
+      {
+        "material_formula": "NH4H2PO4",
+        "material_string": "NH4H2PO4 (99%)"
+      },
+      {
+        "material_formula": "Dy2O3",
+        "material_string": "Dy2O3 (99.99%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1050.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "219185"
+    ],
+    "target": {
+      "material_formula": "Sr3In2Ge3O12",
+      "material_string": "Sr3In2Ge3O12"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3 (99.99 %)"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3 (99.99 %)"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2 (99.99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "219207"
+    ],
+    "target": {
+      "material_formula": "Ca3La6.79Dy0.21(SiO4)5(PO4)O2",
+      "material_string": "CLSPO:3 at% Dy3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99.99%, chemPUR)"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3 (99.99%, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2 (∼99%, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "(NH4)2HPO4",
+        "material_string": "(NH4)2HPO4 (≥99.0%, Alfa Aesar)"
+      },
+      {
+        "material_formula": "Dy2O3",
+        "material_string": "Dy2O3 (99.9%, chemPUR)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219242"
+    ],
+    "target": {
+      "material_formula": "Na3Mg0.4Co0.4Ni0.4Cu0.4Zn0.4SbO6",
+      "material_string": "Na3Q2SbO6"
+    },
+    "precursors": [
+      {
+        "material_formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O",
+        "material_string": "(Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)O"
+      },
+      {
+        "material_formula": "Na3SbO4",
+        "material_string": "Na3SbO4"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "A2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1253.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219243"
+    ],
+    "target": {
+      "material_formula": "Li3Co0.4Ni0.4Cu0.4Mg0.4Zn0.4SbO6",
+      "material_string": "Li3(CoNiCuMgZn)0.4SbO6"
+    },
+    "precursors": [
+      {
+        "material_formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O",
+        "material_string": "(Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)O"
+      },
+      {
+        "material_formula": "Li3SbO4",
+        "material_string": "Li3SbO4"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Lithium carbonate"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219595"
+    ],
+    "target": {
+      "material_formula": "Mg0.999Yb0.001MoO4",
+      "material_string": "0.2 at. % Yb:MgMoO4 crystal"
+    },
+    "precursors": [
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      },
+      {
+        "material_formula": "Yb2O3",
+        "material_string": "Yb2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 973.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220377"
+    ],
+    "target": {
+      "material_formula": "Gd10RuCd3",
+      "material_string": "Gd10RuCd3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd",
+        "material_string": "REs"
+      },
+      {
+        "material_formula": "Cd",
+        "material_string": "Cd"
+      },
+      {
+        "material_formula": "Ru",
+        "material_string": "Ru"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "208865"
+    ],
+    "target": {
+      "material_formula": "K2Ni(PO3)4",
+      "material_string": "K2Ni(PO3)4"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      },
+      {
+        "material_formula": "NiCl2",
+        "material_string": "NiCl2·6H2O"
+      },
+      {
+        "material_formula": "NH4H2PO4",
+        "material_string": "NH4H2PO4"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 623.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220815"
+    ],
+    "target": {
+      "material_formula": "Bi0.88Sm0.12Fe0.9Mg0.08Cr0.02O3",
+      "material_string": "Bi0.88Sm0.12Fe0.9Mg0.1-xCrxO3 (x = 0.02)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bismuth Oxide (Bi2O3, >98 %, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Samarium Oxide (Sm2O3, >98 %)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Iron Oxide (Fe2O3, >98 %)"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "Magnesium Oxide (MgO, 98.9 %)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Chromium Oxide (Cr2O3, 99.0 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220816"
+    ],
+    "target": {
+      "material_formula": "Bi0.88Sm0.12Fe0.9Mg0.06Cr0.04O3",
+      "material_string": "Bi0.88Sm0.12Fe0.9Mg0.1-xCrxO3 compounds with x = 0.02, 0.04, 0.06"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bismuth Oxide (Bi2O3, >98 %, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Samarium Oxide (Sm2O3, >98 %)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Iron Oxide (Fe2O3, >98 %)"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "Magnesium Oxide (MgO, 98.9 %)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Chromium Oxide (Cr2O3, 99.0 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220817"
+    ],
+    "target": {
+      "material_formula": "Bi0.88Sm0.12Fe0.9Mg0.04Cr0.06O3",
+      "material_string": "Bi0.88Sm0.12Fe0.9Mg0.1-xCrxO3 (x = 0.06)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bismuth Oxide (Bi2O3, >98 %, Sigma-Aldrich)"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Samarium Oxide (Sm2O3, >98 %)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Iron Oxide (Fe2O3, >98 %)"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "Magnesium Oxide (MgO, 98.9 %)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Chromium Oxide (Cr2O3, 99.0 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221193"
+    ],
+    "target": {
+      "material_formula": "SrCa2Ga1.87Mn0.13O6",
+      "material_string": "SrCa2Ga1.87Mn0.13O6"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "SrCl2",
+        "material_string": "SrCl2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1473.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221256"
+    ],
+    "target": {
+      "material_formula": "Na0.9Mg0.9In1.1Mo3O12",
+      "material_string": "Na0.9Mg0.9In1.1(MoO4)3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2MoO4",
+        "material_string": "Na2MoO4"
+      },
+      {
+        "material_formula": "MgMoO4",
+        "material_string": "MgMoO4"
+      },
+      {
+        "material_formula": "In2Mo3O12",
+        "material_string": "In2(MoO4)3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 870.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221258"
+    ],
+    "target": {
+      "material_formula": "Na0.7Mg0.7In1.3(MoO4)3",
+      "material_string": "Na0.7Mg0.7In1.3(MoO4)3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2MoO4",
+        "material_string": "Na2MoO4"
+      },
+      {
+        "material_formula": "MgMoO4",
+        "material_string": "MgMoO4"
+      },
+      {
+        "material_formula": "In2(MoO4)3",
+        "material_string": "In2(MoO4)3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 870.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221358"
+    ],
+    "target": {
+      "material_formula": "Na0.99K0.01Fe0.333Mn0.333Ni0.333O2",
+      "material_string": "R-NFM111-K 1%"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaFe0.333Mn0.333Ni0.333O2",
+        "material_string": "S-NFM111"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221364"
+    ],
+    "target": {
+      "material_formula": "LaSrZrGaO6",
+      "material_string": "LaSrZrGaO6"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221365"
+    ],
+    "target": {
+      "material_formula": "La0.95Sr1.05Zr0.95Ga1.05O5.95",
+      "material_string": "La1-xSr1+xZr1-xGa1+xO6-x (x = 0.05)"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3 (99.99 %, Aladdin)"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3 (99.95 %, Aladdin)"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2 (99.99 %, Aladdin)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99 %, Aladdin)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221366"
+    ],
+    "target": {
+      "material_formula": "La0.9Sr1.1Zr0.9Ga1.1O5.9",
+      "material_string": "La0.9Sr1.1Zr0.9Ga1.1O5.9"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3 (99.99 %, Aladdin)"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3 (99.95 %, Aladdin)"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2 (99.99 %, Aladdin)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99 %, Aladdin)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217660"
+    ],
+    "target": {
+      "material_formula": "Ba3Ti0.7Mo1.3O8.3",
+      "material_string": "Ba3Ti0.7Mo1.3O8.3"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217663"
+    ],
+    "target": {
+      "material_formula": "Zn1.77Ni0.23V2O7",
+      "material_string": "Zn1.77Ni0.23V2O7"
+    },
+    "precursors": [
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO (Sigma-Aldrich, 99.99%)"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO (Sigma-Aldrich, 99%)"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5 (Cerac, 99.90%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 973.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218250"
+    ],
+    "target": {
+      "material_formula": "Sm2FeCrO6",
+      "material_string": "polycrystalline Sm2FeCrO6 sample"
+    },
+    "precursors": [
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1423.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218331",
+      "218330"
+    ],
+    "target": {
+      "material_formula": "NaNi0.33Fe0.33Mn0.33O2",
+      "material_string": "NaNi0.33Fe0.33Mn0.33O2"
+    },
+    "precursors": [
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "NaCl",
+        "material_string": "NaCl"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1148.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218332"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3267Fe0.3267Mn0.3267Zn0.01O2",
+      "material_string": "Na(Ni0.33Fe0.33Mn0.33)0.99Zn0.01O2"
+    },
+    "precursors": [
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "nano ZnO"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1148.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218333"
+    ],
+    "target": {
+      "material_formula": "Na(Ni0.33Fe0.33Mn0.33)0.99Al0.01O2",
+      "material_string": "Na(Ni0.33Fe0.33Mn0.33)0.99Al0.01O2"
+    },
+    "precursors": [
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "nano Al2O3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1148.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218334"
+    ],
+    "target": {
+      "material_formula": "Na(Ni0.33Fe0.33Mn0.33)0.98Zn0.01Al0.01O2",
+      "material_string": "Na(Ni0.33Fe0.33Mn0.33)0.98Zn0.01Al0.01O2 (SNFMZA)"
+    },
+    "precursors": [
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO (Sinopharm, 98.0 %)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3 (Sinopharm, 98.0 %)"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2 (Sinopharm, 98.8 %)"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "nano ZnO (Aladdin, 99.9 %)"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "nano Al2O3 (Aladdin, 99.9 %)"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3 (Sinopharm, 99.8 %)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1098.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218520"
+    ],
+    "target": {
+      "material_formula": "Na0.985Bi0.005Ni0.5Mn0.5O2",
+      "material_string": "NNMO-Bi0.03"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "sodium carbonate (in excess 5 %)"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "manganese dioxide"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "nickel oxide powder"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "bismuth oxide powders"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "218574"
+    ],
+    "target": {
+      "material_formula": "SrNi0.2Nb0.2W0.2Ti0.2Fe0.2O3",
+      "material_string": "SrNi0.2Nb0.2W0.2Ti0.2M0.2O3, where M = Fe"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219043"
+    ],
+    "target": {
+      "material_formula": "Gd1.225Sr0.775NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219052"
+    ],
+    "target": {
+      "material_formula": "Gd1.175Sr0.825NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ, x = 0.825"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219053"
+    ],
+    "target": {
+      "material_formula": "Gd1.15Sr0.85NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219054"
+    ],
+    "target": {
+      "material_formula": "Gd1.125Sr0.875NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ (x = 0.875)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219056"
+    ],
+    "target": {
+      "material_formula": "Gd1.05Sr0.95NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219058"
+    ],
+    "target": {
+      "material_formula": "Gd0.95Sr1.05NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219060",
+      "219061"
+    ],
+    "target": {
+      "material_formula": "Gd0.85Sr1.15NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219062"
+    ],
+    "target": {
+      "material_formula": "Gd0.775Sr1.225NiO4",
+      "material_string": "Gd2-xSrxNiO4±δ"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1698.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219085"
+    ],
+    "target": {
+      "material_formula": "(Na0.333Bi0.333Sr0.333)(Ti0.995Mg0.025W0.025)O3",
+      "material_string": "W-Mg co-doped 65NBT-35ST (BNSTWMx), x = 0.5 %"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1423.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219086",
+      "219087"
+    ],
+    "target": {
+      "material_formula": "(Na0.333Bi0.333Sr0.333)(Ti0.99Mg0.05W0.05)O3",
+      "material_string": "W-Mg co-doped 65NBT-35ST (BNSTWMx), x = 1 %"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1423.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219121"
+    ],
+    "target": {
+      "material_formula": "Ca2.97Bi0.03Ga4O9",
+      "material_string": "Ca3-yGa4O9:yBi3+ (y = 0.005, 0.01, 0.02, 0.03)"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99.99 %)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99 %)"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3 (99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "219124"
+    ],
+    "target": {
+      "material_formula": "(Na0.333Bi0.333Sr0.333)(Ti0.975Mg0.0125W0.0125)O3",
+      "material_string": "W-Mg co-doped 65NBT-35ST (BNSTWMx)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1423.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219258"
+    ],
+    "target": {
+      "material_formula": "Bi0.96Sm0.04FeO3",
+      "material_string": "BSFO0.04"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219259"
+    ],
+    "target": {
+      "material_formula": "Bi0.92Sm0.08FeO3",
+      "material_string": "BSFO0.08"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219261"
+    ],
+    "target": {
+      "material_formula": "Bi0.84Sm0.16FeO3",
+      "material_string": "BSFO0.16"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219542"
+    ],
+    "target": {
+      "material_formula": "Ba0.9Y0.1Fe12O19",
+      "material_string": "Ba₀.₉Y₀.₁Fe₁₂O₁₉"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO₃"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y₂O₃"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe₂O₃"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219543"
+    ],
+    "target": {
+      "material_formula": "Ba0.9Y0.1Fe11.9Cr0.1O19",
+      "material_string": "Ba₀.₉Y₀.₁Fe₁₂₋ₓCrₓO₁₉ (x = 0, 0.1, 0.2)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO₃"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y₂O₃"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe₂O₃"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr₂O₃"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "219554"
+    ],
+    "target": {
+      "material_formula": "TbGd(MoO4)3",
+      "material_string": "TbGd(MoO4)3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "RE-oxides (RE2O3)"
+      },
+      {
+        "material_formula": "Tb4O7",
+        "material_string": "Tb4O7"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "220017"
+    ],
+    "target": {
+      "material_formula": "Nd2Se3",
+      "material_string": "Nd2Se3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nd",
+        "material_string": "Nd"
+      },
+      {
+        "material_formula": "Se",
+        "material_string": "Se"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1173.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "220018"
+    ],
+    "target": {
+      "material_formula": "CuCr1.9Mn0.1Se4",
+      "material_string": "CuCr1.9Mn0.1Se4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Cu",
+        "material_string": "Cu"
+      },
+      {
+        "material_formula": "Mn",
+        "material_string": "Mn"
+      },
+      {
+        "material_formula": "Cr",
+        "material_string": "Cr"
+      },
+      {
+        "material_formula": "Se",
+        "material_string": "Se"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "220019"
+    ],
+    "target": {
+      "material_formula": "CuCr1.8Mn0.2Se4",
+      "material_string": "CuCr1.8Mn0.2Se4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Cu",
+        "material_string": "Cu"
+      },
+      {
+        "material_formula": "Mn",
+        "material_string": "Mn"
+      },
+      {
+        "material_formula": "Cr",
+        "material_string": "Cr"
+      },
+      {
+        "material_formula": "Se",
+        "material_string": "Se"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "221392"
+    ],
+    "target": {
+      "material_formula": "Li3Ba2Gd2.91Nd0.09(WO4)8",
+      "material_string": "Li3Ba2Gd2.91Nd0.09(WO4)8"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO₃"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221403"
+    ],
+    "target": {
+      "material_formula": "Ca8.98Eu0.02ZnLi(PO4)7",
+      "material_string": "CZLP: 0.02Eu2+"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99.99 %)"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO (99.99 %)"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3 (99.99 %)"
+      },
+      {
+        "material_formula": "NH4H2PO4",
+        "material_string": "NH4H2PO4 (99 %)"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3 (99.99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1573.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "221582"
+    ],
+    "target": {
+      "material_formula": "Bi0.61Ba0.39Fe0.61Ti0.39O3",
+      "material_string": "xBiFeO₃–(1 −x)BaTiO₃ (BF–BT) ceramics with compositions x = 0.61"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi₂O₃"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe₂O₃"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO₃"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO₂"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1293.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1103.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221583",
+      "221590",
+      "221591"
+    ],
+    "target": {
+      "material_formula": "Bi0.64Ba0.36Fe0.64Ti0.36O3",
+      "material_string": "xBiFeO₃–(1 −x)BaTiO₃ (BF–BT) ceramics with compositions x = 0.64"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi₂O₃ (99 %, Alfa Aesar)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe₂O₃ (99 %, Honeywell)"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO₃ (99 %, Alfa Aesar)"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO₂ (99 %, Aldrich)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1293.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1103.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221584",
+      "221592"
+    ],
+    "target": {
+      "material_formula": "Bi0.67Ba0.33Fe0.67Ti0.33O3",
+      "material_string": "0.67BF-0.33BT ceramics"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi₂O₃ (99 %, Alfa Aesar)"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe₂O₃ (99 %, Honeywell)"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO₃ (99 %, Alfa Aesar)"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO₂ (99 %, Aldrich)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1283.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1103.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221642"
+    ],
+    "target": {
+      "material_formula": "BaFe11.9Ru0.1O19",
+      "material_string": "BaFe11.9Ru0.1O19 (BaMRu)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "RuO2",
+        "material_string": "RuO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221644"
+    ],
+    "target": {
+      "material_formula": "BaFe11.9Re0.1O19",
+      "material_string": "BaFe11.9Re0.1O19 (BaMRe)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "ReO2",
+        "material_string": "ReO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221645"
+    ],
+    "target": {
+      "material_formula": "BaFe11.9Ru0.05Re0.05O19",
+      "material_string": "BaFe11.9Ru0.05Re0.05O19 (BaMRuRe)"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      },
+      {
+        "material_formula": "RuO2",
+        "material_string": "RuO2"
+      },
+      {
+        "material_formula": "ReO2",
+        "material_string": "ReO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221928"
+    ],
+    "target": {
+      "material_formula": "BaSm0.033Sc1.967O4",
+      "material_string": "BaSc2O4: 3 mol% Sm3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "222042"
+    ],
+    "target": {
+      "material_formula": "Lu2.709Tb0.168Eu0.123Al5O12",
+      "material_string": "LuAG:0.09Tb3+,0.03Eu3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "Lu2O3",
+        "material_string": "Lu2O3"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "Tb4O7",
+        "material_string": "Tb4O7"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1823.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222047"
+    ],
+    "target": {
+      "material_formula": "Ca0.9Eu0.1Mo0.9Nb0.1O4",
+      "material_string": "Ca0.9Eu0.1Mo0.9Nb0.1O4 ceramics"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222048"
+    ],
+    "target": {
+      "material_formula": "Ca0.8Eu0.2Mo0.8Nb0.2O4",
+      "material_string": "Ca1-xEuxMo1-xNbxO4 (0.1 ≤ x ≤ 0.7)"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222049"
+    ],
+    "target": {
+      "material_formula": "Ca0.7Eu0.3Mo0.7Nb0.3O4",
+      "material_string": "Ca1-xEuxMo1-xNbxO4 (0.1 ≤ x ≤ 0.7)"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222050"
+    ],
+    "target": {
+      "material_formula": "Ca0.6Eu0.4Mo0.6Nb0.4O4",
+      "material_string": "Ca1-xEuxMo1-xNbxO4 (0.1 ≤ x ≤ 0.7)"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222051"
+    ],
+    "target": {
+      "material_formula": "Ca0.5Eu0.5Mo0.5Nb0.5O4",
+      "material_string": "Ca0.5Eu0.5Mo0.5Nb0.5O4 ceramic"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222052"
+    ],
+    "target": {
+      "material_formula": "Ca0.4Eu0.6Mo0.4Nb0.6O4",
+      "material_string": "Ca0.4Eu0.6Mo0.4Nb0.6O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222053"
+    ],
+    "target": {
+      "material_formula": "Ca0.3Eu0.7Mo0.3Nb0.7O4",
+      "material_string": "Ca0.3Eu0.7Mo0.3Nb0.7O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222064"
+    ],
+    "target": {
+      "material_formula": "(La0.167Nd0.167Sm0.167Eu0.167Gd0.167Dy0.167)CrO3",
+      "material_string": "(La1/6Nd1/6Sm1/6Eu1/6Gd1/6Dy1/6)CrO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      },
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "Dy2O3",
+        "material_string": "Dy2O3"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1823.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "222223"
+    ],
+    "target": {
+      "material_formula": "La4Ni3O8.4F3.5",
+      "material_string": "La4Ni3O8.4F3.5"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "Ni",
+        "material_string": "Ni powder"
+      },
+      {
+        "material_formula": "PVHF",
+        "material_string": "PVDF"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222536",
+      "222537",
+      "222538",
+      "222539"
+    ],
+    "target": {
+      "material_formula": "SrTi0.995Ta0.0025Li0.0025O3",
+      "material_string": "SrTi0.995(Ta1/2Li1/2)0.005O3 ceramics"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "Ta2O5",
+        "material_string": "Ta2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1423.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222601"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3Mn0.3Cu0.2Ti0.2O2",
+      "material_string": "NaNi0.3Mn0.3Cu0.2Ti0.2O2 (NMCTZ-0)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na₂CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222602"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3Mn0.3Cu0.14Ti0.2Zn0.06O2",
+      "material_string": "NaNi0.3Mn0.3Cu0.14Ti0.2Zn0.06O2 (NMCTZ-1)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na₂CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222603"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3Mn0.3Cu0.12Ti0.2Zn0.08O2",
+      "material_string": "NaNi0.3Mn0.3Cu0.12Ti0.2Zn0.08O2 (NMCTZ-2)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na₂CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222604"
+    ],
+    "target": {
+      "material_formula": "NaNi0.3Mn0.3Cu0.1Ti0.2Zn0.1O2",
+      "material_string": "NaNi0.3Mn0.3Cu0.1Ti0.2Zn0.1O2 (NMCTZ-3)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na₂CO3"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222606"
+    ],
+    "target": {
+      "material_formula": "Mg2Y2.44Ce0.06Al1.5Si2O12",
+      "material_string": "MYASO:0.06Ce3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO (AR)"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3 (99.9 %)"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3 (AR)"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2 (99 %)"
+      },
+      {
+        "material_formula": "Ce2O3",
+        "material_string": "Ce2O3 (99.9 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "222655"
+    ],
+    "target": {
+      "material_formula": "Th0.982Ti2.018O6",
+      "material_string": "Th0.982(2)Ti2.018(2)O6"
+    },
+    "precursors": [
+      {
+        "material_formula": "Ti(OCH(CH3)2)4",
+        "material_string": "Ti-isopropoxide, Ti(OCH(CH3)2)4"
+      },
+      {
+        "material_formula": "Th(NO3)4",
+        "material_string": "Th-nitrate, Th(NO3)4∙5H2O"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222658"
+    ],
+    "target": {
+      "material_formula": "Th0.976Ti2.024O6",
+      "material_string": "Th0.976(2)Ti2.024(2)O6"
+    },
+    "precursors": [
+      {
+        "material_formula": "Ti(OCH(CH3)2)4",
+        "material_string": "Ti-isopropoxide, Ti(OCH(CH3)2)4"
+      },
+      {
+        "material_formula": "Th(NO3)4",
+        "material_string": "Th-nitrate, Th(NO3)4∙5H2O"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "222998"
+    ],
+    "target": {
+      "material_formula": "CaSmGaO4",
+      "material_string": "K2NiF4-type t-CaSmGaO4"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "223960"
+    ],
+    "target": {
+      "material_formula": "Na0.98K0.02Fe0.33Mn0.33Ni0.33O2",
+      "material_string": "R-NFM111-K 1%"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaFe0.333Mn0.333Ni0.333O2",
+        "material_string": "S-NFM111"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 773.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "223961"
+    ],
+    "target": {
+      "material_formula": "Na0.97K0.03Fe0.33Mn0.33Ni0.33O2",
+      "material_string": "Na1−xKxFe1/3Mn1/3Ni1/3O2 (x = 0, 0.01, 0.02, 0.03)"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaFe0.333Mn0.333Ni0.333O2",
+        "material_string": "S-NFM111"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1223.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "225150",
+      "225151"
+    ],
+    "target": {
+      "material_formula": "Pb5(VO4)3I",
+      "material_string": "Pb5(VO4)3I"
+    },
+    "precursors": [
+      {
+        "material_formula": "PbO",
+        "material_string": "PbO"
+      },
+      {
+        "material_formula": "PbI2",
+        "material_string": "PbI2"
+      },
+      {
+        "material_formula": "V2O5",
+        "material_string": "V2O5"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 763.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "225160"
+    ],
+    "target": {
+      "material_formula": "Y0.98Ca0.02AlO2.99",
+      "material_string": "Y0.98Ca0.02AlO2.99"
+    },
+    "precursors": [
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3 (99.7 %)"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3 (99.99 %)"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "225161"
+    ],
+    "target": {
+      "material_formula": "Y0.98Sr0.02AlO2.99",
+      "material_string": "Y0.98Sr0.02AlO2.99"
+    },
+    "precursors": [
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3 (99.7 %)"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3 (99.99 %)"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3 (99.9 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "225162"
+    ],
+    "target": {
+      "material_formula": "Y0.98Ba0.02AlO2.99",
+      "material_string": "Y0.98Ba0.02AlO2.99"
+    },
+    "precursors": [
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "227824"
+    ],
+    "target": {
+      "material_formula": "SrLa0.6Eu0.4ZnMn0.004Nb0.996O6",
+      "material_string": "SrLaZnNbO6: 0.004Mn4+, 0.2Eu3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "MnCO3",
+        "material_string": "MnCO3"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "220509"
+    ],
+    "target": {
+      "material_formula": "Ca0.61Nd0.26TiO3",
+      "material_string": "Ca0.61Nd0.26TiO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220510"
+    ],
+    "target": {
+      "material_formula": "Ca0.61Nd0.2392Y0.0208TiO3",
+      "material_string": "Ca0.61(Nd0.92Y0.08)0.26TiO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3"
+      },
+      {
+        "material_formula": "Y2(CO3)3",
+        "material_string": "Y2(CO3)3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220511"
+    ],
+    "target": {
+      "material_formula": "Ca0.61Nd0.2288Y0.0312TiO3",
+      "material_string": "Ca0.61(Nd0.88Y0.12)0.26TiO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3"
+      },
+      {
+        "material_formula": "Y2(CO3)3",
+        "material_string": "Y2(CO3)3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1623.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220522"
+    ],
+    "target": {
+      "material_formula": "KBaHo(MoO4)3",
+      "material_string": "KBaHo(MoO4)3"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      },
+      {
+        "material_formula": "Ho2O3",
+        "material_string": "Ho2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220523"
+    ],
+    "target": {
+      "material_formula": "KBaTm(MoO4)3",
+      "material_string": "KBaTm(MoO4)3"
+    },
+    "precursors": [
+      {
+        "material_formula": "K2CO3",
+        "material_string": "K2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "MoO3",
+        "material_string": "MoO3"
+      },
+      {
+        "material_formula": "Tm2O3",
+        "material_string": "Tm2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1083.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 923.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220802"
+    ],
+    "target": {
+      "material_formula": "La1.9Ca0.1FeMnO6",
+      "material_string": "x = 0.1 (LFMC 5)"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220803"
+    ],
+    "target": {
+      "material_formula": "La1.8Ca0.2FeMnO6",
+      "material_string": "La2-xCaxFeMnO6, where x = 0.2 (LFMC 10)"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220804"
+    ],
+    "target": {
+      "material_formula": "La1.7Ca0.3FeMnO6",
+      "material_string": "La2-xCaxFeMnO6 (where x = 0.3)"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220805"
+    ],
+    "target": {
+      "material_formula": "La1.5Ca0.5FeMnO6",
+      "material_string": "LFMC 25"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "Fe2O3",
+        "material_string": "Fe2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1523.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "220806"
+    ],
+    "target": {
+      "material_formula": "LaGeSbO6",
+      "material_string": "LaGeSbO6"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2"
+      },
+      {
+        "material_formula": "Sb2O3",
+        "material_string": "Sb2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "221129"
+    ],
+    "target": {
+      "material_formula": "Cd2.995Cr0.005Al2Ge3O12",
+      "material_string": "CAG:0.005Cr3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "CdO",
+        "material_string": "Cadmium oxide (CdO, 99.5 %, Aladdin, Shanghai, China)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "chromium oxide (Cr2O3, 99.95 %, Aladdin, Shanghai, China)"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "germanium oxide (GeO2, 99.99 %, Aladdin, Shanghai, China)"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "aluminum oxide (Al2O3, 99.5 %, Aladdin, Shanghai, China)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 873.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "221253"
+    ],
+    "target": {
+      "material_formula": "Ba2Si0.99Mn0.01O4",
+      "material_string": "Ba2Si0.99O4:0.01Mn5+"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2"
+      },
+      {
+        "material_formula": "MnCO3",
+        "material_string": "MnCO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1573.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "221254"
+    ],
+    "target": {
+      "material_formula": "Ba2Ge0.99Mn0.01O4",
+      "material_string": "Ba2Ge0.99O4:0.01Mn5+"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2"
+      },
+      {
+        "material_formula": "MnCO3",
+        "material_string": "MnCO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1573.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "209737"
+    ],
+    "target": {
+      "material_formula": "Ba16Si8Te44.2",
+      "material_string": "Ba16Si8Te44.2"
+    },
+    "precursors": [
+      {
+        "material_formula": "Ba",
+        "material_string": "Ba"
+      },
+      {
+        "material_formula": "Si",
+        "material_string": "Si"
+      },
+      {
+        "material_formula": "Te",
+        "material_string": "Te powder"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1023.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "209765"
+    ],
+    "target": {
+      "material_formula": "Ba16Si8Te44.4",
+      "material_string": "Ba16Si8Te44.4(1)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Ba",
+        "material_string": "Ba"
+      },
+      {
+        "material_formula": "Zr",
+        "material_string": "Zr"
+      },
+      {
+        "material_formula": "Si",
+        "material_string": "Si"
+      },
+      {
+        "material_formula": "Te",
+        "material_string": "Te powder"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1023.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "209892"
+    ],
+    "target": {
+      "material_formula": "Ba0.9Bi0.1Ti0.9Co0.1O3",
+      "material_string": "Ba0.9Bi0.1Ti0.9Co0.1O3"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "barium carbonate BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "titanium oxide TiO2"
+      },
+      {
+        "material_formula": "Bi(NO3)3.5H2O",
+        "material_string": "bismuth nitrate Bi(NO3)3.5H2O"
+      },
+      {
+        "material_formula": "Co(NO3)2.6H2O",
+        "material_string": "cobalt nitrate Co(NO3)2.6H2O"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "209893"
+    ],
+    "target": {
+      "material_formula": "Ba0.8Bi0.2Ti0.8Co0.2O3",
+      "material_string": "Ba0.8Bi0.2Ti0.8Co0.2O3"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "barium carbonate BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "titanium oxide TiO2"
+      },
+      {
+        "material_formula": "Bi(NO3)3.5H2O",
+        "material_string": "bismuth nitrate Bi(NO3)3.5H2O"
+      },
+      {
+        "material_formula": "Co(NO3)2.6H2O",
+        "material_string": "cobalt nitrate Co(NO3)2.6H2O"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "209894"
+    ],
+    "target": {
+      "material_formula": "Ba0.7Bi0.3Ti0.7Co0.3O3",
+      "material_string": "Ba0.7Bi0.3Ti0.7Co0.3O3"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "barium carbonate BaCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "titanium oxide TiO2"
+      },
+      {
+        "material_formula": "Bi(NO3)3.5H2O",
+        "material_string": "bismuth nitrate Bi(NO3)3.5H2O"
+      },
+      {
+        "material_formula": "Co(NO3)2.6H2O",
+        "material_string": "cobalt nitrate Co(NO3)2.6H2O"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1323.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "209961"
+    ],
+    "target": {
+      "material_formula": "Ba2Lu5O2(BO3)5",
+      "material_string": "Ba2Lu5O2(BO3)5"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "H3BO3",
+        "material_string": "H3BO3"
+      },
+      {
+        "material_formula": "Lu2O3",
+        "material_string": "Lu2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "209980"
+    ],
+    "target": {
+      "material_formula": "Li3Y2.95Sm0.05Te2O12",
+      "material_string": "Li3Y3Te2O12:0.05Sm3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      },
+      {
+        "material_formula": "TeO2",
+        "material_string": "TeO2"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "209981"
+    ],
+    "target": {
+      "material_formula": "Li3Y2.88Tb0.05Sm0.07Te2O12",
+      "material_string": "Li3Y3Te2O12:0.05Tb3+,0.07Sm3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      },
+      {
+        "material_formula": "TeO2",
+        "material_string": "TeO2"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      },
+      {
+        "material_formula": "Tb4O7",
+        "material_string": "Tb4O7"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "178442"
+    ],
+    "target": {
+      "material_formula": "La0.250Ce0.250Pr0.250Nd0.250Nb3O9",
+      "material_string": "La1/4Ce1/4Pr1/4Nd1/4Nb3O9 (HE-LaNb3O9)"
+    },
+    "precursors": [
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3 (Macklin, 99.99%)"
+      },
+      {
+        "material_formula": "CeCl3",
+        "material_string": "CeCl3 (Macklin, 99.99%)"
+      },
+      {
+        "material_formula": "Pr2O3",
+        "material_string": "Pr2O3 (Macklin, 99.9%)"
+      },
+      {
+        "material_formula": "Nd2O3",
+        "material_string": "Nd2O3 (Aladdin, 99.99%)"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5 (Macklin, 99.9%)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "204850"
+    ],
+    "target": {
+      "material_formula": "Y3Sc2Al3O12",
+      "material_string": "Y3Sc2Al3O12"
+    },
+    "precursors": [
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "204851"
+    ],
+    "target": {
+      "material_formula": "(Y0.8Eu0.2)3Sc2Al3O12",
+      "material_string": "YSAO:60%Eu3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "204853"
+    ],
+    "target": {
+      "material_formula": "Gd2.4Eu0.6Sc2Ga3O12",
+      "material_string": "Gd3Sc2Ga3O12:60%Eu3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3 (99.99%)"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3 (99.99%)"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3 (99.99%)"
+      },
+      {
+        "material_formula": "Eu2O3",
+        "material_string": "Eu2O3 (99.99%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1773.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "208048"
+    ],
+    "target": {
+      "material_formula": "Li1.2Mn0.54Ni0.13Co0.13O1.95F0.05",
+      "material_string": "Li1.2Mn0.54Ni0.13Co0.13O1.95F0.05"
+    },
+    "precursors": [
+      {
+        "material_formula": "(CH3COO)2Ni",
+        "material_string": "(CH3COO)2Ni·4H2O"
+      },
+      {
+        "material_formula": "(CH3COO)2Mn",
+        "material_string": "(CH3COO)2Mn·4H2O"
+      },
+      {
+        "material_formula": "(CH3COO)2Co",
+        "material_string": "(CH3COO)2Co·4H2O"
+      },
+      {
+        "material_formula": "CH3COOLi",
+        "material_string": "CH3COOLi·2H2O"
+      },
+      {
+        "material_formula": "PVHF",
+        "material_string": "polyvinylidene difluoride (PVDF)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 723.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208219"
+    ],
+    "target": {
+      "material_formula": "Ba4Li0.4Na1.6Nb10O30",
+      "material_string": "Ba4(LixNa1–x)2Nb10O30"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "LiNbO3",
+        "material_string": "LiNbO3"
+      },
+      {
+        "material_formula": "NaNbO3",
+        "material_string": "NaNbO3"
+      },
+      {
+        "material_formula": "BaNb2O6",
+        "material_string": "BaNb2O6"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1558.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208220"
+    ],
+    "target": {
+      "material_formula": "Ba4Li0.2Na1.8Nb10O30",
+      "material_string": "BLNNx, with x = 0.10"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1558.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208221"
+    ],
+    "target": {
+      "material_formula": "Ba4Li0.6Na1.4Nb10O30",
+      "material_string": "BLNN30 (x = 0.30)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "LiNbO3",
+        "material_string": "LiNbO3"
+      },
+      {
+        "material_formula": "NaNbO3",
+        "material_string": "NaNbO3"
+      },
+      {
+        "material_formula": "BaNb2O6",
+        "material_string": "BaNb2O6"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1558.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208224"
+    ],
+    "target": {
+      "material_formula": "Ba4Li1.2Na0.8Nb10O30",
+      "material_string": "BLNNx, with x = 0.60"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "LiNbO3",
+        "material_string": "LiNbO3"
+      },
+      {
+        "material_formula": "NaNbO3",
+        "material_string": "NaNbO3"
+      },
+      {
+        "material_formula": "BaNb2O6",
+        "material_string": "BaNb2O6"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1558.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "210105"
+    ],
+    "target": {
+      "material_formula": "NaGd1.97Sm0.03Ga2InGe2O12",
+      "material_string": "NGGIG:0.03Sm3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaHCO3",
+        "material_string": "NaHCO3"
+      },
+      {
+        "material_formula": "Gd2O3",
+        "material_string": "Gd2O3"
+      },
+      {
+        "material_formula": "Ga2O3",
+        "material_string": "Ga2O3"
+      },
+      {
+        "material_formula": "GeO2",
+        "material_string": "GeO2"
+      },
+      {
+        "material_formula": "In2O3",
+        "material_string": "In2O3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1473.0,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "211177"
+    ],
+    "target": {
+      "material_formula": "Ni0.5Mn0.5Cr2O4",
+      "material_string": "[Ni0.5Mn0.5]Cr2O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO (99.9 %)"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2 (99.9 %)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3 (99.99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211178"
+    ],
+    "target": {
+      "material_formula": "(Ni0.33Mn0.33Co0.33)Cr2O4",
+      "material_string": "[Ni0.33Mn0.33Co0.33]Cr2O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Co3O4",
+        "material_string": "Co3O4 (99.9 %)"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2 (99.9 %)"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO (99.9 %)"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3 (99.99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211179"
+    ],
+    "target": {
+      "material_formula": "Ni0.25Mn0.25Co0.25Cu0.25Cr2O4",
+      "material_string": "[Ni0.25Mn0.25Co0.25Cu0.25]Cr2O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Co3O4",
+        "material_string": "Co3O4"
+      },
+      {
+        "material_formula": "MnO2",
+        "material_string": "MnO2"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211181"
+    ],
+    "target": {
+      "material_formula": "(Ni0.2Mg0.2Co0.2Cu0.2Zn0.2)Cr2O4",
+      "material_string": "[Ni0.2Mg0.2Co0.2Cu0.2Zn0.2]Cr2O4"
+    },
+    "precursors": [
+      {
+        "material_formula": "Co3O4",
+        "material_string": "Co3O4"
+      },
+      {
+        "material_formula": "CuO",
+        "material_string": "CuO"
+      },
+      {
+        "material_formula": "ZnO",
+        "material_string": "ZnO"
+      },
+      {
+        "material_formula": "NiO",
+        "material_string": "NiO"
+      },
+      {
+        "material_formula": "MgO",
+        "material_string": "MgO"
+      },
+      {
+        "material_formula": "Cr2O3",
+        "material_string": "Cr2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.0,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211266",
+      "211267"
+    ],
+    "target": {
+      "material_formula": "Y2.97Ce0.03Al5O12",
+      "material_string": "YAG:0.01Ce3+@SPS-1400 °C"
+    },
+    "precursors": [
+      {
+        "material_formula": "CeO2",
+        "material_string": "CeO2 (99.99 %) "
+      },
+      {
+        "material_formula": "Y2O3",
+        "material_string": "Y2O3 (99.99 %) "
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3 (99.99 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "211271",
+      "211272"
+    ],
+    "target": {
+      "material_formula": "Pb0.895La0.07Zr0.6Ti0.4O3",
+      "material_string": "PLZT (7/60/40)"
+    },
+    "precursors": [
+      {
+        "material_formula": "PbO",
+        "material_string": "PbO"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2"
+      },
+      {
+        "material_formula": "La2O3",
+        "material_string": "La2O3"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1073.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212185"
+    ],
+    "target": {
+      "material_formula": "CaLu2Sc2Al2SiO12",
+      "material_string": "CaLu2Sc2Al2SiO12"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99.999%)"
+      },
+      {
+        "material_formula": "Lu2O3",
+        "material_string": "Lu2O3 (99.999%)"
+      },
+      {
+        "material_formula": "Al2O3",
+        "material_string": "Al2O3 (99.99%)"
+      },
+      {
+        "material_formula": "Sc2O3",
+        "material_string": "Sc2O3 (99.999%)"
+      },
+      {
+        "material_formula": "SiO2",
+        "material_string": "SiO2 (99.99%)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1823.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  },
+  {
+    "coll_code": [
+      "212218"
+    ],
+    "target": {
+      "material_formula": "Ca0.95Sm0.05WO4",
+      "material_string": "Ca(1-x)WO4: xSm3+"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3"
+      },
+      {
+        "material_formula": "Sm2O3",
+        "material_string": "Sm2O3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "212221"
+    ],
+    "target": {
+      "material_formula": "Li10SiP1.7Sb0.3S11.25O0.75",
+      "material_string": "Li10SiP1.7Sb0.3S11.25O0.75 (LSiPSbSO)"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2S",
+        "material_string": "Li2S"
+      },
+      {
+        "material_formula": "SiS2",
+        "material_string": "SiS2"
+      },
+      {
+        "material_formula": "P2S5",
+        "material_string": "P2S5"
+      },
+      {
+        "material_formula": "Sb2O5",
+        "material_string": "Sb2O5"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 823.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "216354"
+    ],
+    "target": {
+      "material_formula": "Ba0.50Sr0.50TiO3",
+      "material_string": "Ba0.50Sr0.50TiO3"
+    },
+    "precursors": [
+      {
+        "material_formula": "BaCO3",
+        "material_string": "Barium carbonate BaCO3"
+      },
+      {
+        "material_formula": "SrCO3",
+        "material_string": "Strontium carbonate SrCO3"
+      },
+      {
+        "material_formula": "TiO2",
+        "material_string": "Titanium (IV) oxide TiO2"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "216792"
+    ],
+    "target": {
+      "material_formula": "Na4SnP2O9",
+      "material_string": "Na4SnP2O9"
+    },
+    "precursors": [
+      {
+        "material_formula": "SnO2",
+        "material_string": "nano-SnO2"
+      },
+      {
+        "material_formula": "Na4P2O7",
+        "material_string": "dried Na4P2O7"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 423.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217060",
+      "217061"
+    ],
+    "target": {
+      "material_formula": "Ti0.96Nb0.04O2",
+      "material_string": "rutile-type 4 at % Nb-doped TiO2 sinter (Ti0.96Nb0.04O2)"
+    },
+    "precursors": [
+      {
+        "material_formula": "TiO2",
+        "material_string": "TiO2 (rutile, 99.99%, Kojundo Chemical Laboratory Co., Ltd., Japan)"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5 (99.9%, FUJIFILM Wako Chemicals, Japan)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1473.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1273.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217180"
+    ],
+    "target": {
+      "material_formula": "Pr0.925Sr0.075VO3.9625",
+      "material_string": "Pr0.925Sr0.075VO3.9625"
+    },
+    "precursors": [
+      {
+        "material_formula": "SrCO3",
+        "material_string": "SrCO3"
+      },
+      {
+        "material_formula": "Pr6O11",
+        "material_string": "Pr6O11"
+      },
+      {
+        "material_formula": "NH4VO3",
+        "material_string": "NH4VO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 973.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217182"
+    ],
+    "target": {
+      "material_formula": "Li2Zr0.95Tb0.05O3",
+      "material_string": "5Tb-LZO"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "Tb(NO3)3",
+        "material_string": "Tb(NO3)3.5H2O"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217183"
+    ],
+    "target": {
+      "material_formula": "Li2Zr0.91Tb0.09O3",
+      "material_string": "10Tb-LZO"
+    },
+    "precursors": [
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "ZrO2",
+        "material_string": "ZrO2"
+      },
+      {
+        "material_formula": "Tb(NO3)3.5H2O",
+        "material_string": "Tb(NO3)3.5H2O"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1173.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217284"
+    ],
+    "target": {
+      "material_formula": "Li3NaB4O8",
+      "material_string": "Trilithium sodium metaborate, or Li3NaB4O8"
+    },
+    "precursors": [
+      {
+        "material_formula": "NaOH",
+        "material_string": "NaOH"
+      },
+      {
+        "material_formula": "LiOH",
+        "material_string": "LiOH"
+      },
+      {
+        "material_formula": "H3BO3",
+        "material_string": "H3BO3"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 823.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217616"
+    ],
+    "target": {
+      "material_formula": "K2Na8Ca(SO4)6",
+      "material_string": "K2Na8Ca(SO4)6 compound"
+    },
+    "precursors": [
+      {
+        "material_formula": "Na2SO4",
+        "material_string": "Na2SO4"
+      },
+      {
+        "material_formula": "K2SO4",
+        "material_string": "K2SO4"
+      },
+      {
+        "material_formula": "CaSO4",
+        "material_string": "CaSO4"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 573.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217621"
+    ],
+    "target": {
+      "material_formula": "CaBi2Nb1.94(W0.750Mn0.250)0.06O9",
+      "material_string": "CBNWM-0LC"
+    },
+    "precursors": [
+      {
+        "material_formula": "Bi2O3",
+        "material_string": "Bi2O3 (99.9 %)"
+      },
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (99.99 %)"
+      },
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5 (99.9 %)"
+      },
+      {
+        "material_formula": "WO3",
+        "material_string": "WO3 (99.99 %)"
+      },
+      {
+        "material_formula": "MnCO3",
+        "material_string": "MnCO3 (99.95 %)"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1123.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217628"
+    ],
+    "target": {
+      "material_formula": "Ca2.98Er0.02TeO6",
+      "material_string": "Ca3TeO6:2.0 mol%Er3+ phosphor"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (A.R.)"
+      },
+      {
+        "material_formula": "TeO2",
+        "material_string": "TeO2 (A.R.)"
+      },
+      {
+        "material_formula": "Er2O3",
+        "material_string": "Er2O3 (A.R.)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1493.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217629"
+    ],
+    "target": {
+      "material_formula": "Ca2.95Er0.05TeO6",
+      "material_string": "Ca3TeO6:5.0 mol%Er3+ phosphor"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (A.R.)"
+      },
+      {
+        "material_formula": "TeO2",
+        "material_string": "TeO2 (A.R.)"
+      },
+      {
+        "material_formula": "Er2O3",
+        "material_string": "Er2O3 (A.R.)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1493.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "217630"
+    ],
+    "target": {
+      "material_formula": "Ca2.9Er0.1TeO6",
+      "material_string": "Ca3TeO6:10.0 mol%Er3+ phosphor"
+    },
+    "precursors": [
+      {
+        "material_formula": "CaCO3",
+        "material_string": "CaCO3 (A.R.)"
+      },
+      {
+        "material_formula": "TeO2",
+        "material_string": "TeO2 (A.R.)"
+      },
+      {
+        "material_formula": "Er2O3",
+        "material_string": "Er2O3 (A.R.)"
+      }
+    ],
+    "sintering_temp": null,
+    "calcination_temp": {
+      "value": 1493.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "208226"
+    ],
+    "target": {
+      "material_formula": "Ba4Li1.6Na0.4Nb10O30",
+      "material_string": "BLNN80"
+    },
+    "precursors": [
+      {
+        "material_formula": "Nb2O5",
+        "material_string": "Nb2O5"
+      },
+      {
+        "material_formula": "Li2CO3",
+        "material_string": "Li2CO3"
+      },
+      {
+        "material_formula": "Na2CO3",
+        "material_string": "Na2CO3"
+      },
+      {
+        "material_formula": "BaCO3",
+        "material_string": "BaCO3"
+      },
+      {
+        "material_formula": "LiNbO3",
+        "material_string": "LiNbO3"
+      },
+      {
+        "material_formula": "NaNbO3",
+        "material_string": "NaNbO3"
+      },
+      {
+        "material_formula": "BaNb2O6",
+        "material_string": "BaNb2O6"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1558.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": {
+      "value": 1373.15,
+      "unit": "K",
+      "tier": 1
+    }
+  },
+  {
+    "coll_code": [
+      "210519"
+    ],
+    "target": {
+      "material_formula": "(Ti0.2V0.2Cr0.2Nb0.2Mo0.2)4AlC3",
+      "material_string": "(Ti0.2V0.2Cr0.2Nb0.2Mo0.2)4AlC3"
+    },
+    "precursors": [
+      {
+        "material_formula": "Ti",
+        "material_string": "Ti"
+      },
+      {
+        "material_formula": "V",
+        "material_string": "V"
+      },
+      {
+        "material_formula": "Cr",
+        "material_string": "Cr"
+      },
+      {
+        "material_formula": "Nb",
+        "material_string": "Nb"
+      },
+      {
+        "material_formula": "Mo",
+        "material_string": "Mo"
+      },
+      {
+        "material_formula": "Al",
+        "material_string": "Al"
+      },
+      {
+        "material_formula": "C",
+        "material_string": "C"
+      }
+    ],
+    "sintering_temp": {
+      "value": 1673.15,
+      "unit": "K",
+      "tier": 1
+    },
+    "calcination_temp": null
+  }
+]
