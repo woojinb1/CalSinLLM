@@ -1,0 +1,22 @@
+{
+  "Sintering Temperature": {
+    "mean": 943.992090109719,
+    "std": 342.8818223824972,
+    "use_log": false
+  },
+  "Sintering Time": {
+    "mean": 9.245311648898918,
+    "std": 5.391848718929743,
+    "use_log": false
+  },
+  "Calcination Temperature": {
+    "mean": 690.5717337172205,
+    "std": 275.77435272774994,
+    "use_log": false
+  },
+  "Calcination Time": {
+    "mean": 6.5510466111586645,
+    "std": 2.400362854414555,
+    "use_log": false
+  }
+}
